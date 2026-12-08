@@ -1,0 +1,69 @@
+================================================================================================
+STUDY 074DvB v4.0 MASTER SUMMARY | Elapsed: 81.5s
+================================================================================================
+
+1. ALLELE-HARMONIZED LOCAL r_g & h2 EXCESS-VARIANCE PARADOX
+                    comparison  n_blocks  mean_local_r  std_local_r  n_pos  n_neg  antagonism_ratio  p_bidir_sym  p_h2_var_excess
+        SCZ_vs_CAC_Kavousi_ALL      1802       -0.0050       0.2223    137    149             0.521       0.5155              NaN
+SCZ_vs_CAC_Kavousi_H2_ENRICHED       815       -0.0059       0.2579     89     95             0.516       0.7125     7.352850e-14
+         SCZ_vs_CAD_Aragam_ALL      1807       -0.0004       0.2853    243    246             0.503       0.9279              NaN
+ SCZ_vs_CAD_Aragam_H2_ENRICHED      1166       -0.0009       0.3203    202    196             0.492       0.8021     3.895504e-26
+
+2. ANTI-GHOST LD-GATED COLOC (SCZ vs CAC/CAD, TOP 20 BY PP_H4_LDGated_1e5)
+ n_snps  PP_H3  PP_H4_primary  PP_H4_sec_LDGated  PP_H4_LDGated_1e6  PP_H4_LDGated_1e5  n_valid_sec_CS                 coloc_tier  lead_Z_1  lead_Z_2_harm    p_SMR  p_HEIDI_Satt  pass_HEIDI    gene               category         comparison
+   2824 0.0367         0.0077             0.9960             0.9611             0.9960               2   Tier2_Secondary_CS_Coloc     4.833          1.550 0.139888  7.596726e-02        True SPARCL1     Opposing_Astro_ECM  SCZ_vs_CAD_Aragam
+   3871 0.9967         0.0000             0.8920             0.4523             0.8920               2   Tier2_Secondary_CS_Coloc    10.570          0.703 0.482827  0.000000e+00       False     C4A      Shared_Complement  SCZ_vs_CAD_Aragam
+   1833 0.1685         0.0412             0.7280             0.2112             0.7280               1   Tier2_Secondary_CS_Coloc     3.938          3.478 0.009136  5.508616e-02        True   ERBB2           Shared_Other  SCZ_vs_CAD_Aragam
+   3649 0.1686         0.7078             0.0358             0.1950             0.7078               2 Tier1b_Primary_Coloc_HetLD     6.760          4.151 0.000404  1.442590e-02       False   PTK2B  Opposing_Synaptic_Hub  SCZ_vs_CAD_Aragam
+   4584 0.9958         0.0000             0.6057             0.1331             0.6057               2  Tier3_Distinct_Signals_H3    10.543          0.640 0.522653  1.734363e-36       False    AGER      Opposing_MHC_RAGE  SCZ_vs_CAD_Aragam
+   2202 0.0798         0.0049             0.3740             0.0564             0.3740               1       Null_or_Underpowered    -3.707         -0.662 0.514552  3.046209e-01        True  CDKN2B        ATH_9p21_Anchor  SCZ_vs_CAD_Aragam
+   2250 0.0805         0.0049             0.3736             0.0563             0.3736               1       Null_or_Underpowered    -3.707         -0.662 0.514552  3.025936e-01        True  CDKN2A        ATH_9p21_Anchor  SCZ_vs_CAD_Aragam
+   6868 0.8818         0.0010             0.2657             0.0349             0.2657               1  Tier3_Distinct_Signals_H3     9.660          1.129 0.262301  5.625891e-01        True HLA-DMA          Shared_MHC_II  SCZ_vs_CAD_Aragam
+   1919 0.0564         0.0044             0.2388             0.0304             0.2388               1       Null_or_Underpowered    -3.707         -0.989 0.339281  3.558995e-01        True  CDKN2B        ATH_9p21_Anchor SCZ_vs_CAC_Kavousi
+   1960 0.0566         0.0044             0.2385             0.0304             0.2385               1       Null_or_Underpowered    -3.707         -0.989 0.339281  3.083322e-01        True  CDKN2A        ATH_9p21_Anchor SCZ_vs_CAC_Kavousi
+   1727 0.0173         0.0104             0.0593             0.0063             0.0593               1       Null_or_Underpowered    -4.142          0.304 0.761808  3.943411e-01        True    CALR          Opposing_CHIP SCZ_vs_CAC_Kavousi
+   4264 0.6179         0.0026             0.0416             0.0043             0.0416               2       Null_or_Underpowered     9.228          0.764 0.446157  2.491355e-08       False    DAXX      Opposing_Telomere  SCZ_vs_CAD_Aragam
+   2089 0.0649         0.0381             0.0128             0.0040             0.0381               1       Null_or_Underpowered     7.160         -0.893 0.375438  2.374551e-01        True  PPFIA3 Shared_Vesicular_Triad SCZ_vs_CAC_Kavousi
+   1552 0.0936         0.0260             0.0000             0.0027             0.0260               0       Null_or_Underpowered    -5.024          1.198 0.243986  0.000000e+00       False   TERF2      Opposing_Telomere SCZ_vs_CAC_Kavousi
+   3382 0.1677         0.0251             0.0019             0.0026             0.0251               1       Null_or_Underpowered     6.760          1.788 0.083968  1.138536e-11       False   PTK2B  Opposing_Synaptic_Hub SCZ_vs_CAC_Kavousi
+   2243 0.0839         0.0213             0.0000             0.0022             0.0213               0       Null_or_Underpowered     7.262          0.886 0.379294  5.302592e-01        True    NRGN        Shared_Synaptic SCZ_vs_CAC_Kavousi
+   2045 0.1044         0.0182             0.0097             0.0019             0.0182               2       Null_or_Underpowered    -4.506          0.557 0.580085  7.759118e-01        True    CBX6 Shared_PRC1_Senescence SCZ_vs_CAC_Kavousi
+   2535 0.3183         0.0178             0.0000             0.0018             0.0178               0       Null_or_Underpowered    -4.070          1.523 0.153706  8.514036e-02        True  PPP3CC             Shared_LTP  SCZ_vs_CAD_Aragam
+   4000 0.2635         0.0163             0.0108             0.0017             0.0163               1       Null_or_Underpowered     9.228          0.693 0.489456  2.145524e-39       False    DAXX      Opposing_Telomere SCZ_vs_CAC_Kavousi
+   1589 0.0296         0.0158             0.0000             0.0016             0.0158               0       Null_or_Underpowered     3.938          2.456 0.037172  2.693555e-01        True   ERBB2           Shared_Other SCZ_vs_CAC_Kavousi
+
+3. 3-WAY MULTI-TRAIT HYPRCOLOC (SCZ x VASCULAR x LDL-C, TOP 15)
+ n_snps_3way  PP_SCZ_Vasc_only  PP_3way_shared       lipid_mediation_call   gene                 category vascular_trait
+        2473            0.0000          0.9947        3Way_Lipid_Mediated  NFKB1      Shared_Inflammatory            CAD
+        2178            0.0000          0.9244        3Way_Lipid_Mediated  NFKB1      Shared_Inflammatory            CAC
+        2407            0.0000          0.5010        3Way_Lipid_Mediated CDKN2A          ATH_9p21_Anchor            CAC
+        2357            0.0000          0.4951           Distinct_or_Null CDKN2B          ATH_9p21_Anchor            CAC
+        2768            0.0000          0.3665           Distinct_or_Null CDKN2A          ATH_9p21_Anchor            CAD
+        2711            0.0000          0.3592           Distinct_or_Null CDKN2B          ATH_9p21_Anchor            CAD
+        2281            0.0000          0.1297           Distinct_or_Null   CALR            Opposing_CHIP            CAD
+        2752            0.0000          0.0457           Distinct_or_Null    MAG           Opposing_Oligo            CAC
+        2013            0.0001          0.0352           Distinct_or_Null   CALR            Opposing_CHIP            CAC
+        1856            0.0000          0.0343           Distinct_or_Null  ERBB2             Shared_Other            CAC
+        2469            0.0000          0.0326           Distinct_or_Null  HELLS Opposing_Heterochromatin            CAD
+        2617            0.8556          0.0209 SCZ_Vasc_Lipid_Independent   NRGN          Shared_Synaptic            CAC
+        2999            0.7661          0.0193 SCZ_Vasc_Lipid_Independent   NRGN          Shared_Synaptic            CAD
+        1851            0.0000          0.0188           Distinct_or_Null  TERF2        Opposing_Telomere            CAC
+        3062            0.0001          0.0117           Distinct_or_Null    MAG           Opposing_Oligo            CAD
+
+4. JOINT 5x5 MULTI-SNP 6p21 MHC COJO (SCZ, CAC, CAD)
+trait     gene   lead_rsid  r_LD_with_C4A  Z_obs        p_obs  Z_joint_5x5_COJO  p_joint_5x5_COJO  jointly_independent
+  SCZ      C4A    rs497309          0.999 10.454 1.391000e-25             1.769      7.684562e-02                False
+  SCZ     AGER   rs3096690          0.922 10.490 8.587000e-26             2.476      1.329692e-02                 True
+  SCZ HLA-DRB5   rs7763411          0.892  9.460 3.607000e-21            -1.400      1.615486e-01                False
+  SCZ  HLA-DMA rs113913737          0.612  9.228 3.193000e-20             4.742      2.120209e-06                 True
+  SCZ     DAXX   rs3130008          0.117 -5.868 4.945000e-09            -7.847      4.255802e-15                 True
+  CAC      C4A   rs2243873          0.999  3.094 1.989000e-03             2.332      1.972516e-02                 True
+  CAC     AGER   rs9267873          0.213  3.330 8.542000e-04             1.601      1.094063e-01                False
+  CAC HLA-DRB5   rs9271055          0.257  4.817 1.435000e-06             3.753      1.746932e-04                 True
+  CAC  HLA-DMA   rs3130177         -0.113  3.764 1.668000e-04             4.454      8.427730e-06                 True
+  CAC     DAXX  rs61687548         -0.076  2.780 5.452000e-03             3.265      1.095348e-03                 True
+  CAD      C4A   rs3128759          0.999  5.886 3.953000e-09             3.543      3.952427e-04                 True
+  CAD     AGER   rs3130283          0.511  5.677 1.368000e-08             3.090      2.002103e-03                 True
+  CAD HLA-DRB5   rs9271349          0.001  5.011 5.416000e-07             4.860      1.172505e-06                 True
+  CAD  HLA-DMA rs569379263          0.000  3.594 3.259000e-04             3.571      3.552832e-04                 True
+  CAD     DAXX rs138644007          0.000 -3.879 1.050000e-04            -4.000      6.337373e-05                 True
