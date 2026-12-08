@@ -1,0 +1,4 @@
+panel,n_genes,median_abs_t_panel,median_abs_t_genome,mean_hedges_g,n_FDR_lt_005,p_competitive_enrich
+074D_Shared_Myeloid_Senescence,14,3.392,1.565,0.282,9,0.006989140193300731
+074D_Antagonistic_Hubs,9,2.225,1.565,0.159,4,0.1479385899330531
+105A_CGR_Redox_Glutamate_Lipid,12,3.9,1.565,0.398,9,0.001604703292498436

@@ -1,0 +1,85 @@
+================================================================================================
+STUDY 074DvD v4.0 MASTER SUMMARY | Elapsed: 6245.4s | Replication GSE28829: True
+================================================================================================
+
+1. GSE43292 BULK DECONVOLUTION SHIFTS (32 PAIRED PATIENTS)
+ signature  n_markers  mean_delta_Z  t_paired     p_paired
+ Mac_Score          7         1.041     5.993 1.253301e-06
+VSMC_Score          5        -1.064    -5.821 2.044142e-06
+Endo_Score          5         0.879     6.506 2.929135e-07
+
+2. 10,000x GENOME-WIDE EMPIRICAL PERMUTATION ENRICHMENT (BULK vs COMPOSITION-ADJUSTED)
+                mode                          panel  n_genes  median_abs_t_panel  median_abs_t_genome  mean_abs_t_panel  n_FDR_lt_005  p_perm_10k    p_mwu  FDR_perm
+      Bulk_Moderated 074D_Shared_Myeloid_Senescence       14               3.392                1.565             3.394             9    0.009699 0.006989  0.014549
+      Bulk_Moderated         074D_Antagonistic_Hubs        9               2.225                1.565             3.094             4    0.081992 0.147939  0.081992
+      Bulk_Moderated 105A_CGR_Redox_Glutamate_Lipid       12               3.900                1.565             3.841             9    0.003800 0.001605  0.011399
+Composition_Adjusted 074D_Shared_Myeloid_Senescence       14               1.094                0.770             1.048             0    0.222678 0.175509  0.334017
+Composition_Adjusted         074D_Antagonistic_Hubs        9               0.877                0.770             0.961             0    0.393161 0.304424  0.393161
+Composition_Adjusted 105A_CGR_Redox_Glutamate_Lipid       12               1.200                0.770             1.101             0    0.160284 0.118840  0.334017
+
+3. TOP 25 TWO-COHORT PLAQUE META & COMPOSITION-ADJUSTED INTRINSIC HITS
+    gene                          panel  hedges_g_plaque  hedges_g_rep  meta_g_plaque  FDR_meta_plaque  intrinsic_beta0  p_intrinsic  intrinsic_survives  rep_concordant
+   PTK2B         074D_Antagonistic_Hubs            1.123         1.448          1.196     3.067408e-07           0.0227     0.672564               False            True
+ SPARCL1         074D_Antagonistic_Hubs           -1.106        -1.218         -1.132     6.689759e-07          -0.0103     0.874008               False            True
+   ERBB2 074D_Shared_Myeloid_Senescence           -0.991        -0.880         -0.965     8.609519e-06           0.0720     0.244704               False            True
+  AGPAT3 105A_CGR_Redox_Glutamate_Lipid            0.982         0.894          0.962     8.899078e-06           0.0725     0.188815               False            True
+   HELLS         074D_Antagonistic_Hubs            0.787         0.912          0.813     8.311731e-05           0.0454     0.565562               False            True
+  HOMER1 105A_CGR_Redox_Glutamate_Lipid           -0.891        -0.579         -0.819     1.033773e-04           0.0301     0.764302               False           False
+     C4B 074D_Shared_Myeloid_Senescence            0.847           NaN          0.847     2.304199e-04           0.2002     0.147425               False           False
+    CBX6 074D_Shared_Myeloid_Senescence           -0.678        -0.748         -0.692     6.667920e-04           0.1000     0.110935               False            True
+  SLC1A3 105A_CGR_Redox_Glutamate_Lipid            0.868         1.472          1.059     1.294312e-03          -0.0675     0.517073               False            True
+  CDKN2A 074D_Shared_Myeloid_Senescence            0.577         0.592          0.580     4.326640e-03          -0.0886     0.227116               False           False
+   NFKB1 074D_Shared_Myeloid_Senescence            0.593         0.406          0.555     6.818544e-03           0.0148     0.781198               False           False
+   TERF2         074D_Antagonistic_Hubs           -0.384        -0.626         -0.429     3.889107e-02           0.0606     0.133407               False           False
+    CALR         074D_Antagonistic_Hubs            0.812         0.271          0.633     5.033613e-02           0.0445     0.386761               False           False
+ HLA-DMA 074D_Shared_Myeloid_Senescence            0.882         2.085          1.412     6.594153e-02          -0.1227     0.055476               False            True
+    CBX4 074D_Shared_Myeloid_Senescence            0.463         1.056          0.655     6.661114e-02          -0.0133     0.842149               False            True
+    DLG4 105A_CGR_Redox_Glutamate_Lipid            0.356         0.844          0.479     8.254380e-02          -0.0050     0.937572               False            True
+  CDKN2B 074D_Shared_Myeloid_Senescence            0.423         0.137          0.367     9.055222e-02           0.0058     0.921973               False           False
+HLA-DRB5 074D_Shared_Myeloid_Senescence            0.380           NaN          0.380     1.108434e-01          -0.3547     0.152640               False           False
+      C2 074D_Shared_Myeloid_Senescence            1.122         3.239          2.117     1.372488e-01           0.0716     0.353962               False            True
+    NRGN 074D_Shared_Myeloid_Senescence           -0.282        -0.504         -0.323     1.424769e-01           0.0921     0.323526               False           False
+ HLA-DMB 074D_Shared_Myeloid_Senescence            0.772         2.320          1.484     1.588606e-01          -0.1531     0.038011               False            True
+    AGER         074D_Antagonistic_Hubs            0.351         0.081          0.299     1.874805e-01          -0.0376     0.524343               False           False
+    GLUL 105A_CGR_Redox_Glutamate_Lipid            1.179         0.290          0.784     2.048297e-01           0.0625     0.252297               False           False
+  NFE2L2 105A_CGR_Redox_Glutamate_Lipid           -0.176        -0.476         -0.230     3.450297e-01           0.0231     0.635995               False           False
+    GCLC 105A_CGR_Redox_Glutamate_Lipid            1.006         0.091          0.599     3.991286e-01           0.1037     0.216344               False           False
+
+4. 6-LAYER MASTER CROSS-ORGAN SYNTHESIS (074DvB x 074DvC x 074DvD x 106AvE x 082AvC x 106AvA)
+    gene                          panel  meta_g_plaque intrinsic_survives  vsmc_LTO_rho  mac_LTO_rho  dlpfc_GM_Z  dlpfc_WM_Z           snrna_ct  snrna_log2FC  PP_H4_LDGated_1e5  n_convergent_layers       CrossOrgan_Tier
+   PTK2B         074D_Antagonistic_Hubs          1.196              False        0.0724      -0.0889         NaN         NaN                NaN           NaN             0.7078                    4 TierA_CrossOrgan_Core
+ SPARCL1         074D_Antagonistic_Hubs         -1.132              False       -0.2883       0.0723         NaN         NaN                NaN           NaN             0.9960                    4 TierA_CrossOrgan_Core
+    CBX6 074D_Shared_Myeloid_Senescence         -0.692              False       -0.1451       0.0199       0.682      -2.004                NaN           NaN             0.0182                    4 TierA_CrossOrgan_Core
+    GLUL 105A_CGR_Redox_Glutamate_Lipid          0.784              False        0.1470       0.0072       0.836      -0.376         Astrocytes     -0.726188                NaN                    3      TierB_MultiLayer
+      C2 074D_Shared_Myeloid_Senescence          2.117              False        0.1571       0.2000         NaN         NaN                NaN           NaN                NaN                    3      TierB_MultiLayer
+   ERBB2 074D_Shared_Myeloid_Senescence         -0.965              False       -0.0095       0.0248         NaN         NaN                NaN           NaN             0.7280                    3      TierB_MultiLayer
+ HLA-DMA 074D_Shared_Myeloid_Senescence          1.412              False        0.0850       0.3045         NaN         NaN                NaN           NaN             0.2657                    3      TierB_MultiLayer
+  SLC1A3 105A_CGR_Redox_Glutamate_Lipid          1.059              False           NaN          NaN       1.056      -0.441   Oligodendrocytes     -0.571277                NaN                    3      TierB_MultiLayer
+   HELLS         074D_Antagonistic_Hubs          0.813              False        0.0336       0.0306         NaN         NaN                NaN           NaN             0.0047                    3      TierB_MultiLayer
+ HLA-DMB 074D_Shared_Myeloid_Senescence          1.484              False        0.0619       0.2455         NaN         NaN                NaN           NaN                NaN                    3      TierB_MultiLayer
+    CBX4 074D_Shared_Myeloid_Senescence          0.655              False        0.0452      -0.0017         NaN         NaN                NaN           NaN             0.0042                    3      TierB_MultiLayer
+  AGPAT3 105A_CGR_Redox_Glutamate_Lipid          0.962              False           NaN          NaN       0.042      -0.661        OPCs...COPs      0.341670                NaN                    2      TierB_MultiLayer
+     C4B 074D_Shared_Myeloid_Senescence          0.847              False       -0.0255          NaN         NaN         NaN                NaN           NaN                NaN                    2      TierB_MultiLayer
+    CALR         074D_Antagonistic_Hubs          0.633              False        0.1303       0.0505         NaN         NaN                NaN           NaN             0.0593                    2      TierB_MultiLayer
+ SLC7A11 105A_CGR_Redox_Glutamate_Lipid          0.294               True        0.0173      -0.0239       1.015       0.593         Astrocytes     -0.344070                NaN                    2      TierB_MultiLayer
+   NFKB1 074D_Shared_Myeloid_Senescence          0.555              False        0.0755      -0.0431         NaN         NaN                NaN           NaN             0.0086                    2      TierB_MultiLayer
+  CDKN2A 074D_Shared_Myeloid_Senescence          0.580              False        0.0929       0.0753         NaN         NaN                NaN           NaN             0.3736                    2      TierB_MultiLayer
+  SLC1A2 105A_CGR_Redox_Glutamate_Lipid         -0.194              False        0.0121      -0.0240       0.408      -1.707 Excitatory.neurons     -0.308837                NaN                    2      TierB_MultiLayer
+    AGER         074D_Antagonistic_Hubs          0.299              False        0.0244      -0.0151         NaN         NaN                NaN           NaN             0.6057                    2      TierB_MultiLayer
+     MAG         074D_Antagonistic_Hubs         -0.080              False        0.0563      -0.0012      -0.838       0.231          Microglia      1.680482             0.0017                    2      TierB_MultiLayer
+    CHKB 105A_CGR_Redox_Glutamate_Lipid            NaN                NaN           NaN          NaN      -1.355      -2.733                NaN           NaN                NaN                    2      TierB_MultiLayer
+    GCLC 105A_CGR_Redox_Glutamate_Lipid          0.599              False           NaN          NaN         NaN         NaN                NaN           NaN                NaN                    1  TierC_Single_Or_Null
+  HOMER1 105A_CGR_Redox_Glutamate_Lipid         -0.819              False           NaN          NaN      -0.386      -1.554   Oligodendrocytes      0.474999                NaN                    1  TierC_Single_Or_Null
+  PCYT1A 105A_CGR_Redox_Glutamate_Lipid          0.250              False           NaN          NaN      -0.839      -0.043                NaN           NaN                NaN                    1  TierC_Single_Or_Null
+    GCLM 105A_CGR_Redox_Glutamate_Lipid          0.154              False           NaN          NaN         NaN         NaN                NaN           NaN                NaN                    1  TierC_Single_Or_Null
+  CDKN2B 074D_Shared_Myeloid_Senescence          0.367              False        0.0391       0.0095         NaN         NaN                NaN           NaN             0.3740                    1  TierC_Single_Or_Null
+HLA-DRB5 074D_Shared_Myeloid_Senescence          0.380              False        0.1125       0.2902         NaN         NaN                NaN           NaN             0.0064                    1  TierC_Single_Or_Null
+    DLG4 105A_CGR_Redox_Glutamate_Lipid          0.479              False           NaN          NaN      -0.052      -1.785 Excitatory.neurons     -0.327295                NaN                    1  TierC_Single_Or_Null
+    NRGN 074D_Shared_Myeloid_Senescence         -0.323              False       -0.3366      -0.1941         NaN         NaN                NaN           NaN             0.0213                    1  TierC_Single_Or_Null
+   ACOX1 105A_CGR_Redox_Glutamate_Lipid         -0.155              False           NaN          NaN       1.842      -0.933          Microglia      1.240047                NaN                    1  TierC_Single_Or_Null
+  PPP3CC 074D_Shared_Myeloid_Senescence         -0.196              False       -0.0144       0.0319         NaN         NaN                NaN           NaN             0.0178                    1  TierC_Single_Or_Null
+  SLC1A1         074D_Antagonistic_Hubs          0.340              False        0.0343       0.0130         NaN         NaN                NaN           NaN             0.0044                    1  TierC_Single_Or_Null
+  PPFIA3 074D_Shared_Myeloid_Senescence          0.079              False       -0.0140       0.0478         NaN         NaN                NaN           NaN             0.0381                    1  TierC_Single_Or_Null
+   TERF2         074D_Antagonistic_Hubs         -0.429              False        0.0014       0.0376         NaN         NaN                NaN           NaN             0.0260                    0  TierC_Single_Or_Null
+  NFE2L2 105A_CGR_Redox_Glutamate_Lipid         -0.230              False           NaN          NaN         NaN         NaN                NaN           NaN                NaN                    0  TierC_Single_Or_Null
+    DAXX         074D_Antagonistic_Hubs          0.033              False        0.0011       0.0240         NaN         NaN                NaN           NaN             0.0416                    0  TierC_Single_Or_Null

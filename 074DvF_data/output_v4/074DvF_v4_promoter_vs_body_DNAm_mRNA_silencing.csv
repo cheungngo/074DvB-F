@@ -1,0 +1,9 @@
+scope,comparison,n_genes,spearman_rho,p_rho,inverse_silencing_frac,p_inverse_binom
+074D_Target_Panel,Promoter_DNAm_vs_Plaque_mRNA (meta_g_plaque),22,-0.417,0.05333987474748145,12/22 (54.5%),0.4159059524536133
+074D_Target_Panel,Promoter_DNAm_vs_Plaque_mRNA (intrinsic_beta0),22,0.126,0.5765977724368205,10/22 (45.5%),0.7382664680480957
+074D_Target_Panel,GeneBody_DNAm_vs_Plaque_mRNA (meta_g_plaque),21,-0.321,0.15625650175659503,10/21 (47.6%),0.6681880950927734
+074D_Target_Panel,GeneBody_DNAm_vs_Plaque_mRNA (intrinsic_beta0),21,0.139,0.5480180624883648,12/21 (57.1%),0.33181190490722656
+074D_Target_Panel,AllCpG_DNAm_vs_Plaque_mRNA (meta_g_plaque),22,-0.514,0.014312414476149815,10/22 (45.5%),0.7382664680480957
+074D_Target_Panel,AllCpG_DNAm_vs_Plaque_mRNA (intrinsic_beta0),22,0.053,0.8164691262307053,12/22 (54.5%),0.4159059524536133
+Full_Genome_450K_x_GSE43292,GW_Promoter_vs_GSE43292,17053,-0.191,3.138730785466036e-140,9345/17053 (54.8%),2.323936895625639e-36
+Full_Genome_450K_x_GSE43292,GW_GeneBody_vs_GSE43292,16130,-0.105,4.5136775904442196e-41,8481/16130 (52.6%),2.9843582518376736e-11

@@ -1,0 +1,76 @@
+==============================================================================================
+STUDY 074DvD v3.0 MASTER SUMMARY | Elapsed: 692.9s
+==============================================================================================
+
+1. GSE43292 COMPETITIVE PANEL ENRICHMENT (32 PAIRED PATIENTS vs GENOME)
+                         panel  n_genes  median_abs_t_panel  median_abs_t_genome  mean_hedges_g  n_FDR_lt_005  p_competitive_enrich
+074D_Shared_Myeloid_Senescence       14               3.392                1.565          0.282             9              0.006989
+        074D_Antagonistic_Hubs        9               2.225                1.565          0.159             4              0.147939
+105A_CGR_Redox_Glutamate_Lipid       12               3.900                1.565          0.398             9              0.001605
+
+2. TOP 25 GSE43292 PATIENT-PAIRED ATHEROMA DE HITS (PANEL GENES)
+    gene  n_pairs  plaque_diff  hedges_g_plaque  t_plaque_mod  p_plaque_mod  p_wilcoxon  patient_conc_frac  FDR_plaque_gw                          panel
+    GLUL       32       0.5890            1.179         6.836  6.224010e-08    0.000002              0.781       0.000004 105A_CGR_Redox_Glutamate_Lipid
+   PTK2B       32       0.4177            1.123         6.513  1.640346e-07    0.000004              0.781       0.000007         074D_Antagonistic_Hubs
+      C2       32       1.0030            1.122         6.505  1.677710e-07    0.000001              0.875       0.000007 074D_Shared_Myeloid_Senescence
+ SPARCL1       32      -0.7514           -1.106        -6.412  2.224355e-07    0.000003              0.875       0.000008         074D_Antagonistic_Hubs
+    GCLC       32       0.3624            1.006         5.831  1.287479e-06    0.000005              0.781       0.000022 105A_CGR_Redox_Glutamate_Lipid
+   ERBB2       32      -0.5239           -0.991        -5.746  1.666624e-06    0.000013              0.844       0.000027 074D_Shared_Myeloid_Senescence
+  AGPAT3       32       0.2406            0.982         5.694  1.957607e-06    0.000007              0.812       0.000030 105A_CGR_Redox_Glutamate_Lipid
+  HOMER1       32      -0.4651           -0.891        -5.167  9.666210e-06    0.000028              0.781       0.000098 105A_CGR_Redox_Glutamate_Lipid
+ HLA-DMA       32       0.6500            0.882         5.111  1.145266e-05    0.000023              0.781       0.000111 074D_Shared_Myeloid_Senescence
+  SLC1A3       32       0.7012            0.868         5.033  1.452791e-05    0.000032              0.812       0.000133 105A_CGR_Redox_Glutamate_Lipid
+     C4B       32       0.5899            0.847         4.912  2.091940e-05    0.000004              0.844       0.000176 074D_Shared_Myeloid_Senescence
+    CALR       32       0.1654            0.812         4.710  3.843089e-05    0.000033              0.875       0.000286         074D_Antagonistic_Hubs
+   HELLS       32       0.2447            0.787         4.562  5.983918e-05    0.000074              0.812       0.000408         074D_Antagonistic_Hubs
+ HLA-DMB       32       0.6048            0.772         4.475  7.744978e-05    0.000134              0.750       0.000503 074D_Shared_Myeloid_Senescence
+  PCYT1A       32       0.1422            0.688         3.988  3.233568e-04    0.000214              0.750       0.001636 105A_CGR_Redox_Glutamate_Lipid
+    CBX6       32      -0.2260           -0.678        -3.931  3.810393e-04    0.000773              0.781       0.001877 074D_Shared_Myeloid_Senescence
+ SLC7A11       32       0.4742            0.658         3.813  5.346930e-04    0.000837              0.781       0.002491 105A_CGR_Redox_Glutamate_Lipid
+   NFKB1       32       0.1213            0.593         3.436  1.536663e-03    0.001667              0.719       0.006161 074D_Shared_Myeloid_Senescence
+  CDKN2A       32       0.1911            0.577         3.348  1.954993e-03    0.001667              0.750       0.007565 074D_Shared_Myeloid_Senescence
+  SLC1A2       32      -0.1187           -0.520        -3.017  4.729318e-03    0.006479              0.656       0.016100 105A_CGR_Redox_Glutamate_Lipid
+    CBX4       32       0.1197            0.463         2.684  1.103475e-02    0.011140              0.625       0.033510 074D_Shared_Myeloid_Senescence
+    GCLM       32       0.1669            0.438         2.540  1.566228e-02    0.034120              0.625       0.044923 105A_CGR_Redox_Glutamate_Lipid
+  CDKN2B       32       0.0964            0.423         2.455  1.919340e-02    0.013230              0.719       0.053452 074D_Shared_Myeloid_Senescence
+   TERF2       32      -0.0671           -0.384        -2.225  3.262299e-02    0.006479              0.719       0.083803         074D_Antagonistic_Hubs
+HLA-DRB5       32       0.4279            0.380         2.203  3.429883e-02    0.000162              0.875       0.087252 074D_Shared_Myeloid_Senescence
+
+3. 5-LAYER MASTER 074D SYNTHESIS (074DvB v4.0 x 074DvC v4.0 x 074DvD v3.0 x 106AvE)
+    gene                          panel  hedges_g_plaque  FDR_plaque_gw  dlpfc_GM_Z  dlpfc_WM_Z  PP_H4_LDGated_1e5       lipid_mediation_call
+   PTK2B         074D_Antagonistic_Hubs            1.123       0.000007         NaN         NaN             0.7078 SCZ_Vasc_Lipid_Independent
+ SPARCL1         074D_Antagonistic_Hubs           -1.106       0.000008         NaN         NaN             0.9960           Distinct_or_Null
+    CALR         074D_Antagonistic_Hubs            0.812       0.000286         NaN         NaN             0.0593           Distinct_or_Null
+   HELLS         074D_Antagonistic_Hubs            0.787       0.000408         NaN         NaN             0.0047           Distinct_or_Null
+   TERF2         074D_Antagonistic_Hubs           -0.384       0.083803         NaN         NaN             0.0260           Distinct_or_Null
+    AGER         074D_Antagonistic_Hubs            0.351       0.118710         NaN         NaN             0.6057           Distinct_or_Null
+     MAG         074D_Antagonistic_Hubs           -0.101       0.728409      -0.838       0.231             0.0017           Distinct_or_Null
+  SLC1A1         074D_Antagonistic_Hubs           -0.093       0.750271         NaN         NaN             0.0044           Distinct_or_Null
+    DAXX         074D_Antagonistic_Hubs            0.045       0.888052         NaN         NaN             0.0416           Distinct_or_Null
+      C2 074D_Shared_Myeloid_Senescence            1.122       0.000007         NaN         NaN                NaN                        NaN
+   ERBB2 074D_Shared_Myeloid_Senescence           -0.991       0.000027         NaN         NaN             0.7280           Distinct_or_Null
+ HLA-DMA 074D_Shared_Myeloid_Senescence            0.882       0.000111         NaN         NaN             0.2657           Distinct_or_Null
+     C4B 074D_Shared_Myeloid_Senescence            0.847       0.000176         NaN         NaN                NaN                        NaN
+ HLA-DMB 074D_Shared_Myeloid_Senescence            0.772       0.000503         NaN         NaN                NaN                        NaN
+    CBX6 074D_Shared_Myeloid_Senescence           -0.678       0.001877       0.682      -2.004             0.0182           Distinct_or_Null
+   NFKB1 074D_Shared_Myeloid_Senescence            0.593       0.006161         NaN         NaN             0.0086        3Way_Lipid_Mediated
+  CDKN2A 074D_Shared_Myeloid_Senescence            0.577       0.007565         NaN         NaN             0.3736        3Way_Lipid_Mediated
+    CBX4 074D_Shared_Myeloid_Senescence            0.463       0.033510         NaN         NaN             0.0042           Distinct_or_Null
+  CDKN2B 074D_Shared_Myeloid_Senescence            0.423       0.053452         NaN         NaN             0.3740           Distinct_or_Null
+HLA-DRB5 074D_Shared_Myeloid_Senescence            0.380       0.087252         NaN         NaN             0.0064           Distinct_or_Null
+    NRGN 074D_Shared_Myeloid_Senescence           -0.282       0.228585         NaN         NaN             0.0213 SCZ_Vasc_Lipid_Independent
+  PPP3CC 074D_Shared_Myeloid_Senescence           -0.170       0.516468         NaN         NaN             0.0178           Distinct_or_Null
+  PPFIA3 074D_Shared_Myeloid_Senescence            0.015       0.965695         NaN         NaN             0.0381           Distinct_or_Null
+    GLUL 105A_CGR_Redox_Glutamate_Lipid            1.179       0.000004       0.836      -0.376                NaN                        NaN
+    GCLC 105A_CGR_Redox_Glutamate_Lipid            1.006       0.000022         NaN         NaN                NaN                        NaN
+  AGPAT3 105A_CGR_Redox_Glutamate_Lipid            0.982       0.000030       0.042      -0.661                NaN                        NaN
+  HOMER1 105A_CGR_Redox_Glutamate_Lipid           -0.891       0.000098      -0.386      -1.554                NaN                        NaN
+  SLC1A3 105A_CGR_Redox_Glutamate_Lipid            0.868       0.000133       1.056      -0.441                NaN                        NaN
+  PCYT1A 105A_CGR_Redox_Glutamate_Lipid            0.688       0.001636      -0.839      -0.043                NaN                        NaN
+ SLC7A11 105A_CGR_Redox_Glutamate_Lipid            0.658       0.002491       1.015       0.593                NaN                        NaN
+  SLC1A2 105A_CGR_Redox_Glutamate_Lipid           -0.520       0.016100       0.408      -1.707                NaN                        NaN
+    GCLM 105A_CGR_Redox_Glutamate_Lipid            0.438       0.044923         NaN         NaN                NaN                        NaN
+    DLG4 105A_CGR_Redox_Glutamate_Lipid            0.356       0.112539      -0.052      -1.785                NaN                        NaN
+   ACOX1 105A_CGR_Redox_Glutamate_Lipid            0.189       0.461462       1.842      -0.933                NaN                        NaN
+  NFE2L2 105A_CGR_Redox_Glutamate_Lipid           -0.176       0.497958         NaN         NaN                NaN                        NaN
+    CHKB 105A_CGR_Redox_Glutamate_Lipid              NaN            NaN      -1.355      -2.733                NaN                        NaN
