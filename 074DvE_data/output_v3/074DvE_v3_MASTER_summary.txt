@@ -1,0 +1,92 @@
+================================================================================================
+STUDY 074DvE v3.0 MASTER SUMMARY | Elapsed: 773.5s
+================================================================================================
+
+1. EXACT ANCHOR-SNP TRANS-ANCESTRY & CROSS-VASCULAR CONCORDANCE (COCHRAN Q / I2)
+      trait_1              trait_2  n_anchors  spearman_rho        p_rho sign_concordance  p_sign_binom  Q_het  I2_pct       p_Q_het
+ SCZ_EUR_PGC3    SCZ_CrossAnc_2026         20         0.992 7.097516e-18   20/20 (100.0%)  9.536743e-07   1.53     0.0  1.000000e+00
+ SCZ_EUR_PGC3           CAD_Aragam         20         0.075 7.526365e-01    11/20 (55.0%)  4.119015e-01 336.20    94.1  3.090935e-59
+ SCZ_EUR_PGC3 CAC_MultiAnc_Kavousi         19         0.189 4.372150e-01     8/19 (42.1%)  8.203583e-01 304.02    93.8  2.992202e-53
+ SCZ_EUR_PGC3    Stroke_GIGASTROKE         19        -0.318 1.852468e-01     7/19 (36.8%)  9.164658e-01 323.66    94.1  2.761759e-57
+ SCZ_EUR_PGC3         AF_AFGenPlus         20        -0.295 2.071354e-01    10/20 (50.0%)  5.880985e-01 368.58    94.6  6.544263e-66
+ SCZ_EUR_PGC3         LDL_EUR_GLGC         20         0.328 1.582439e-01    11/20 (55.0%)  4.119015e-01 276.47    92.8  5.007834e-47
+   CAD_Aragam CAC_MultiAnc_Kavousi         10         0.915 2.044724e-04     9/10 (90.0%)  1.074219e-02 344.07    97.1  7.227172e-68
+   CAD_Aragam        CAC_EUR_local         10         0.891 5.421442e-04     8/10 (80.0%)  5.468750e-02 338.06    97.0  1.357929e-66
+CAC_EUR_local CAC_MultiAnc_Kavousi          9         0.983 1.936196e-06      8/9 (88.9%)  1.953125e-02   0.84     0.0  9.997242e-01
+   CAD_Aragam    Stroke_GIGASTROKE          9         0.833 5.265691e-03      7/9 (77.8%)  8.984375e-02 580.57    98.4 3.088202e-119
+   CAD_Aragam         AF_AFGenPlus         13         0.044 8.866190e-01     7/13 (53.8%)  5.000000e-01 804.56    98.4 1.457718e-163
+ LDL_EUR_GLGC         LDL_EAS_GLGC         10         0.370 2.930501e-01     7/10 (70.0%)  1.718750e-01  88.22    88.7  1.207561e-14
+ LDL_EUR_GLGC         LDL_AFR_GLGC         15         0.246 3.759505e-01     9/15 (60.0%)  3.036194e-01  99.82    85.0  1.414246e-14
+ LDL_EUR_GLGC         LDL_HIS_GLGC         14         0.767 1.367682e-03    12/14 (85.7%)  6.469727e-03  87.84    84.1  9.692245e-13
+ LDL_EUR_GLGC         LDL_SAS_GLGC         13         0.560 4.634591e-02     9/13 (69.2%)  1.334229e-01  84.43    84.6  1.607516e-12
+
+2. TOP CONDITIONED MODULE ENRICHMENT (OLS + 10,000x PERMUTATION)
+               trait               module  n_genes  beta_cond  t_cond  p_ols_1sided  p_perm_10k  FDR_perm
+        SCZ_EUR_PGC3           Shared_MHC        3      4.837   3.594      0.001119    0.004200  0.115988
+        LDL_EUR_GLGC           Shared_MHC        3      7.046   3.551      0.001229    0.004800  0.115988
+   SCZ_CrossAnc_2026           Shared_MHC        3      4.563   3.172      0.002785    0.005799  0.115988
+        LDL_SAS_GLGC           Shared_MHC        3      1.478   3.166      0.002820    0.008899  0.133487
+CAC_MultiAnc_Kavousi PRC1_Senescence_9p21        4      4.492   3.681      0.000927    0.012699  0.152385
+       CAC_EUR_local PRC1_Senescence_9p21        4      4.448   3.511      0.001340    0.015598  0.155984
+          CAD_Aragam PRC1_Senescence_9p21        4     11.195   3.034      0.003744    0.028397  0.236226
+        LDL_HIS_GLGC           Shared_MHC        3      1.695   2.410      0.013780    0.031497  0.236226
+   Stroke_GIGASTROKE PRC1_Senescence_9p21        4      1.167   1.798      0.045000    0.053195  0.354631
+        LDL_AFR_GLGC           Shared_MHC        3      0.704   1.507      0.075130    0.083692  0.502150
+        AF_AFGenPlus        Shared_NonMHC        5      1.409   1.141      0.134905    0.148985  0.693131
+        LDL_HIS_GLGC  Opposing_Hetero_MHC        4      0.669   1.040      0.156370    0.148985  0.693131
+        LDL_AFR_GLGC  Opposing_Hetero_MHC        4      0.417   0.996      0.166549    0.159984  0.693131
+   SCZ_CrossAnc_2026        Shared_NonMHC        5      1.538   1.011      0.163025    0.165683  0.693131
+        LDL_EAS_GLGC           Shared_MHC        3      0.880   1.188      0.125531    0.173283  0.693131
+        AF_AFGenPlus           Shared_MHC        3      1.345   0.807      0.215480    0.220378  0.826417
+        SCZ_EUR_PGC3        Shared_NonMHC        5      1.090   0.714      0.242312    0.247275  0.872736
+   SCZ_CrossAnc_2026  Opposing_Hetero_MHC        4      0.854   0.537      0.299172    0.278772  0.903687
+        LDL_EUR_GLGC  Opposing_Hetero_MHC        4      1.071   0.460      0.325740    0.313169  0.903687
+   Stroke_GIGASTROKE        Shared_NonMHC        5      0.275   0.422      0.339147    0.330167  0.903687
+
+3. UNSIGNED GENE-LEVEL SIMES-Z VASCULAR SPECTRUM (21 STAGE 3 LOCI)
+    gene               module  AF_AFGenPlus  CAC_EUR_local  CAC_MultiAnc_Kavousi  CAD_Aragam  LDL_AFR_GLGC  LDL_EAS_GLGC  LDL_EUR_GLGC  LDL_HIS_GLGC  LDL_SAS_GLGC  SCZ_CrossAnc_2026  SCZ_EUR_PGC3  Stroke_GIGASTROKE
+    AGER  Opposing_Hetero_MHC         4.982          1.096                 1.135       4.405         1.342         2.246         9.041         2.774         1.816             10.379         9.954              0.622
+     C4A           Shared_MHC         4.588          0.500                 1.172       4.006         0.478         2.054         9.781         3.377         2.788              9.942         9.907              1.808
+    CALR  Opposing_Glia_Redox         3.148          1.482                 1.761       2.327         1.482         0.691         2.545         0.074         1.141              3.039         2.746              0.932
+    CBX4 PRC1_Senescence_9p21         1.859          0.512                 0.388       0.001         0.000         0.614         0.700         2.917         0.007              2.179         1.796              0.607
+    CBX6 PRC1_Senescence_9p21         5.563          2.052                 2.490       1.114         0.523         1.613         1.257         0.128         2.064              3.764         3.463              1.963
+  CDKN2A PRC1_Senescence_9p21         0.699          9.634                 9.557      25.076         0.035         0.168         5.537         0.005         1.354              1.200         2.169              3.159
+  CDKN2B PRC1_Senescence_9p21         0.428          9.755                 9.690      26.813         0.064         0.453         5.614         0.007         1.471              1.342         2.228              3.686
+    DAXX  Opposing_Hetero_MHC         0.012          0.598                 0.158       1.767         1.082         0.411         2.973         1.153         0.659              5.698         4.982              0.445
+   ERBB2        Shared_NonMHC         7.613          2.375                 1.764       3.160         0.199         2.557         5.431         1.079         0.722              2.586         2.143              1.639
+   HELLS  Opposing_Hetero_MHC         1.547          3.479                 3.240       2.071         0.283         1.739         4.797         2.184         0.582              0.824         0.607              2.379
+ HLA-DMA           Shared_MHC         1.423          0.688                 1.502       0.792         1.308         1.887         5.125         1.333         1.652              8.720         8.694              2.627
+HLA-DRB5           Shared_MHC         1.086          0.074                 0.330       1.737         3.544         2.273        17.813         3.957         1.955              6.716         6.990              0.004
+     MAG  Opposing_Glia_Redox         0.679          0.016                 0.166       1.451         1.632         3.375         2.810         1.070         0.432              0.591         0.614              0.418
+   NFKB1        Shared_NonMHC         5.494          1.963                 2.241       1.117         0.938         0.001         5.841         0.661         0.995              4.448         4.623              1.408
+    NRGN        Shared_NonMHC         0.760          0.867                 0.873       1.262         0.000         1.676         1.515         1.301         0.079              6.441         6.524              3.521
+  PPFIA3        Shared_NonMHC         0.553          0.071                 0.001       0.917         1.572         0.357         0.966         0.002         1.552              3.446         3.311              0.094
+  PPP3CC        Shared_NonMHC         1.387          0.388                 0.882       0.972         0.066         1.112         0.353         0.156         0.428              3.086         3.039              1.684
+   PTK2B  Opposing_Glia_Redox         0.005          2.026                 2.379       1.011         0.053         0.784         1.260         0.039         0.018              3.992         3.957              1.784
+  SLC1A1  Opposing_Glia_Redox         0.010          2.201                 2.030       0.053         0.001         1.254         0.519         0.016         0.197              0.231         0.481              0.054
+ SPARCL1  Opposing_Glia_Redox         1.078          1.892                 1.936       1.978         0.355         0.015         1.978         1.474         0.024              1.913         2.287              0.416
+   TERF2  Opposing_Hetero_MHC         1.414          1.195                 1.495       0.206         1.523         0.145         3.449         1.120         1.993              3.566         3.748              1.474
+
+4. FINAL 074D MASTER LEDGER (vB v4.0 x vC v4.0 x vD v4.0 x vE v3.0)
+    gene               module  SCZ_EUR_PGC3  CAD_Aragam  CAC_MultiAnc_Kavousi  Stroke_GIGASTROKE  AF_AFGenPlus  LDL_EUR_GLGC  PP_H4_LDGated_1e5  vsmc_LTO_rho  meta_g_plaque       CrossOrgan_Tier
+ SPARCL1  Opposing_Glia_Redox         2.287       1.978                 1.936              0.416         1.078         1.978             0.9960       -0.2883         -1.132 TierA_CrossOrgan_Core
+     C4A           Shared_MHC         9.907       4.006                 1.172              1.808         4.588         9.781             0.8920       -0.0104            NaN                   NaN
+   ERBB2        Shared_NonMHC         2.143       3.160                 1.764              1.639         7.613         5.431             0.7280       -0.0095         -0.965      TierB_MultiLayer
+   PTK2B  Opposing_Glia_Redox         3.957       1.011                 2.379              1.784         0.005         1.260             0.7078        0.0724          1.196 TierA_CrossOrgan_Core
+    AGER  Opposing_Hetero_MHC         9.954       4.405                 1.135              0.622         4.982         9.041             0.6057        0.0244          0.299      TierB_MultiLayer
+  CDKN2B PRC1_Senescence_9p21         2.228      26.813                 9.690              3.686         0.428         5.614             0.3740        0.0391          0.367  TierC_Single_Or_Null
+  CDKN2A PRC1_Senescence_9p21         2.169      25.076                 9.557              3.159         0.699         5.537             0.3736        0.0929          0.580      TierB_MultiLayer
+ HLA-DMA           Shared_MHC         8.694       0.792                 1.502              2.627         1.423         5.125             0.2657        0.0850          1.412      TierB_MultiLayer
+    CALR  Opposing_Glia_Redox         2.746       2.327                 1.761              0.932         3.148         2.545             0.0593        0.1303          0.633      TierB_MultiLayer
+    DAXX  Opposing_Hetero_MHC         4.982       1.767                 0.158              0.445         0.012         2.973             0.0416        0.0011          0.033  TierC_Single_Or_Null
+  PPFIA3        Shared_NonMHC         3.311       0.917                 0.001              0.094         0.553         0.966             0.0381       -0.0140          0.079  TierC_Single_Or_Null
+   TERF2  Opposing_Hetero_MHC         3.748       0.206                 1.495              1.474         1.414         3.449             0.0260        0.0014         -0.429  TierC_Single_Or_Null
+    NRGN        Shared_NonMHC         6.524       1.262                 0.873              3.521         0.760         1.515             0.0213       -0.3366         -0.323  TierC_Single_Or_Null
+    CBX6 PRC1_Senescence_9p21         3.463       1.114                 2.490              1.963         5.563         1.257             0.0182       -0.1451         -0.692 TierA_CrossOrgan_Core
+  PPP3CC        Shared_NonMHC         3.039       0.972                 0.882              1.684         1.387         0.353             0.0178       -0.0144         -0.196  TierC_Single_Or_Null
+   NFKB1        Shared_NonMHC         4.623       1.117                 2.241              1.408         5.494         5.841             0.0086        0.0755          0.555      TierB_MultiLayer
+HLA-DRB5           Shared_MHC         6.990       1.737                 0.330              0.004         1.086        17.813             0.0064        0.1125          0.380  TierC_Single_Or_Null
+   HELLS  Opposing_Hetero_MHC         0.607       2.071                 3.240              2.379         1.547         4.797             0.0047        0.0336          0.813      TierB_MultiLayer
+  SLC1A1  Opposing_Glia_Redox         0.481       0.053                 2.030              0.054         0.010         0.519             0.0044        0.0343          0.340  TierC_Single_Or_Null
+    CBX4 PRC1_Senescence_9p21         1.796       0.001                 0.388              0.607         1.859         0.700             0.0042        0.0452          0.655      TierB_MultiLayer
+     MAG  Opposing_Glia_Redox         0.614       1.451                 0.166              0.418         0.679         2.810             0.0017        0.0563         -0.080      TierB_MultiLayer

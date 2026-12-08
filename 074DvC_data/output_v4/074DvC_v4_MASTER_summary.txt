@@ -1,0 +1,153 @@
+================================================================================================
+STUDY 074DvC v4.0 MASTER SUMMARY | Elapsed: 15.1s
+================================================================================================
+
+1. GSE159677 AITCHISON CLR COMPOSITIONAL SHIFTS (AC vs PA)
+        cell_type  n_patients  mean_frac_AC  mean_frac_PA  delta_frac_AC_PA  delta_CLR_AC_PA  t_CLR    p_CLR  p_raw_prop concordance  FDR_CLR
+    Dendritic_APC           3        0.0898        0.0667            0.0231           0.3836  2.231 0.155346    0.134516         3/3 0.255693
+      Endothelial           3        0.1003        0.2675           -0.1672          -0.9234 -2.423 0.136380    0.163875         3/3 0.255693
+Macrophage_Plaque           3        0.1955        0.0989            0.0966           0.6652  1.789 0.215502    0.315309         3/3 0.258603
+        T_NK_Cell           3        0.3853        0.2422            0.1431           0.6286  2.101 0.170462    0.156516         3/3 0.255693
+ VSMC_Contractile           3        0.1545        0.1751           -0.0206          -0.1270 -0.322 0.778194    0.767123         2/3 0.778194
+  VSMC_OsteoFibro           3        0.0745        0.1495           -0.0750          -0.6270 -3.412 0.076225    0.147400         3/3 0.255693
+
+2. TOP 25 AMBIENT-GUARDED MODERATED PSEUDOBULK DE HITS (GSE159677)
+        cell_type     gene  pseudobulk_diff_AC_PA  hedges_g_mod  p_moderated  FDR_moderated  hedges_g_strict  p_strict  ambient_robust
+ VSMC_Contractile  HLA-DRA                 0.2943         6.689     0.000005       0.002559            3.251  0.000183            True
+Macrophage_Plaque     CALR                 0.5284         4.775     0.000028       0.006731            3.915  0.000075            True
+      Endothelial HLA-DRB5                -1.0459        -4.044     0.000064       0.010104           -3.619  0.000110            True
+        T_NK_Cell  HLA-DRA                 0.3488         3.666     0.000103       0.012189            4.986  0.000023            True
+  VSMC_OsteoFibro     NRGN                 0.1774         3.396     0.000149       0.014100            2.100  0.001414            True
+      Endothelial    ACKR1                -2.4952        -3.014     0.000263       0.020794           -2.948  0.000292            True
+ VSMC_Contractile     C1QA                 0.0875         2.705     0.000439       0.025190            2.252  0.001030            True
+ VSMC_Contractile     C1QB                 0.0842         2.668     0.000469       0.025190            1.819  0.002685            True
+Macrophage_Plaque    TREM2                 0.3293         2.656     0.000478       0.025190            1.895  0.002241            True
+Macrophage_Plaque   S100A8                -1.2609        -2.546     0.000583       0.027626           -3.014  0.000263            True
+Macrophage_Plaque   S100A9                -0.6703        -2.478     0.000662       0.028536           -2.586  0.000542            True
+Macrophage_Plaque     GLUL                 0.5963         2.350     0.000847       0.033447            2.263  0.001007            True
+  VSMC_OsteoFibro      FN1                 1.2936         2.176     0.001205       0.043648            2.878  0.000328            True
+      Endothelial  HLA-DRA                -1.4011        -2.104     0.001404       0.043648           -1.964  0.001913            True
+  VSMC_OsteoFibro     CBX6                -0.1206        -2.034     0.001635       0.043648           -1.501  0.006110            True
+  VSMC_OsteoFibro    RUNX2                 0.1241         2.028     0.001655       0.043648            2.010  0.001723            True
+    Dendritic_APC     CALR                 0.3428         2.020     0.001686       0.043648            1.339  0.009749            True
+      Endothelial     CALR                 0.3150         2.017     0.001695       0.043648            2.526  0.000605            True
+    Dendritic_APC  HLA-DMA                 0.1559         2.003     0.001750       0.043648            0.674  0.096419           False
+  VSMC_OsteoFibro      DCN                -2.3713        -1.876     0.002344       0.054013           -1.634  0.004269            True
+      Endothelial  HLA-DMA                -0.6746        -1.850     0.002491       0.054013           -1.867  0.002396            True
+Macrophage_Plaque     IL7R                 0.1139         1.810     0.002748       0.054013            1.841  0.002545            True
+Macrophage_Plaque     APOE                 1.6041         1.803     0.002789       0.054013            1.640  0.004207            True
+ VSMC_Contractile     CBX6                -0.1687        -1.801     0.002807       0.054013           -2.183  0.001186            True
+ VSMC_Contractile HLA-DQA1                 0.0557         1.783     0.002935       0.054013            0.969  0.032405            True
+
+3. TOP 15 CROSS-LINEAGE INVERSIONS (OPPOSING AC-vs-PA DIRECTIONS)
+                             contrast     gene  g_lineage1  g_lineage2  opposing_sign  Z_inversion  p_inversion  FDR_inversion
+      VSMC_Contractile_vs_Endothelial  HLA-DRA       6.689      -2.104           True       18.845 3.223383e-79   1.018589e-76
+      VSMC_Contractile_vs_Endothelial HLA-DRB5       1.478      -4.044           True       11.836 2.556520e-32   2.692868e-30
+     Macrophage_Plaque_vs_Endothelial HLA-DRB5       0.591      -4.044           True        9.934 2.957072e-23   2.336087e-21
+      VSMC_Contractile_vs_Endothelial HLA-DQA1       1.783      -1.712           True        7.491 6.830435e-14   3.083454e-12
+     Macrophage_Plaque_vs_Endothelial     GLUL       2.350      -0.770           True        6.687 2.276226e-11   8.991093e-10
+     Macrophage_Plaque_vs_Endothelial   LGALS3       1.422      -1.585           True        6.446 1.148517e-10   4.032571e-09
+       VSMC_OsteoFibro_vs_Endothelial      DCN      -1.876       1.025           True       -6.218 5.025795e-10   1.588151e-08
+     Macrophage_Plaque_vs_Endothelial  HLA-DRA       0.607      -2.104           True        5.809 6.289132e-09   1.656138e-07
+VSMC_Contractile_vs_Macrophage_Plaque   S100A9       0.128      -2.478           True        5.585 2.331140e-08   5.666463e-07
+     Macrophage_Plaque_vs_Endothelial  HLA-DMA       0.681      -1.850           True        5.425 5.797946e-08   1.308679e-06
+     Macrophage_Plaque_vs_Endothelial     NRGN      -1.585       0.914           True       -5.356 8.492752e-08   1.789140e-06
+       VSMC_OsteoFibro_vs_Endothelial  HLA-DRA       0.309      -2.104           True        5.170 2.345232e-07   3.529016e-06
+      VSMC_Contractile_vs_Endothelial  HLA-DMA       0.549      -1.850           True        5.143 2.706916e-07   3.888115e-06
+     Macrophage_Plaque_vs_Endothelial      DCN      -1.367       1.025           True       -5.127 2.940342e-07   4.039775e-06
+     Macrophage_Plaque_vs_Endothelial HLA-DQA1       0.631      -1.712           True        5.023 5.098209e-07   6.444136e-06
+
+4. PATIENT-PAIRED PARACRINE LIGAND-RECEPTOR SHIFTS (AC vs PA)
+                    axis ligand receptor            sender          receiver  n_patients  mean_AC  mean_PA  delta_LR_AC_PA  t_paired  p_paired concordance   FDR_LR
+        EatMe_CALR_TREM2   CALR    TREM2   VSMC_OsteoFibro Macrophage_Plaque           3   0.7977   0.4570          0.3407    23.586  0.001793         3/3 0.015753
+     Complement_VSMC_Mac   C1QA     CD14  VSMC_Contractile Macrophage_Plaque           3   0.5136   0.1872          0.3263    19.477  0.002626         3/3 0.015753
+     Complement_C1QB_Mac   C1QB     CD14  VSMC_Contractile Macrophage_Plaque           3   0.4877   0.1372          0.3505    14.743  0.004569         3/3 0.018276
+   Lipid_TREM2_Autocrine   APOE    TREM2 Macrophage_Plaque Macrophage_Plaque           3   1.0159   0.2917          0.7242     4.310  0.049840         3/3 0.149520
+       Alarmin_RAGE_Endo S100A8     AGER Macrophage_Plaque       Endothelial           3   0.0803   0.1655         -0.0852    -3.406  0.076443         3/3 0.175848
+        ECM_Integrin_Mac    FN1    ITGB1   VSMC_OsteoFibro Macrophage_Plaque           3   1.4906   0.9749          0.5157     3.146  0.087924         3/3 0.175848
+  Collagen_Integrin_Endo COL1A1    ITGB1   VSMC_OsteoFibro       Endothelial           3   1.2115   1.1616          0.0499     2.457  0.133299         3/3 0.228512
+          DAMP_RAGE_Endo  HMGB1     AGER Macrophage_Plaque       Endothelial           3   0.1289   0.1549         -0.0260    -1.790  0.215265         2/3 0.322898
+Osteopontin_Integrin_Mac   SPP1    ITGB1   VSMC_OsteoFibro Macrophage_Plaque           3   0.8591   0.1589          0.7003     1.628  0.245086         3/3 0.326781
+      Complement_C4A_Mac    C4A     CD14   VSMC_OsteoFibro Macrophage_Plaque           3   0.0325   0.0173          0.0152     1.397  0.297279         2/3 0.356735
+       Alarmin_RAGE_VSMC S100A9     AGER Macrophage_Plaque   VSMC_OsteoFibro           3   0.1233   0.1513         -0.0281    -1.013  0.417525         2/3 0.455482
+          DAMP_RAGE_VSMC  HMGB1     AGER Macrophage_Plaque   VSMC_OsteoFibro           3   0.1410   0.1395          0.0015     0.065  0.954339         2/3 0.954339
+
+5. HKSJ + DUAL-BED + LOCO VSMC OSTEOCHONDROGENIC LTO META-ANALYSIS (TOP 25)
+   gene  n_samples  total_cells  meta_rho       p_hksj     FDR_hksj  I2_pct  rho_Carotid  rho_Coronary  both_beds_concordant  loco_concordant  rho_strict_pure
+   CNN1         17        21165   -0.6740 1.088926e-12 6.863363e-11    97.0      -0.6346       -0.7180                  True             True          -0.6762
+  ACTA2         17        21165   -0.7710 1.737560e-12 6.863363e-11    98.2      -0.7381       -0.8016                  True             True          -0.7654
+  TAGLN         17        21165   -0.7382 9.872534e-12 2.544136e-10    98.3      -0.6907       -0.7839                  True             True          -0.7409
+  CALD1         17        21165   -0.6304 1.288170e-11 2.544136e-10    97.4      -0.5918       -0.6697                  True             True          -0.6055
+  MYH11         17        21165   -0.6694 3.691410e-11 5.832427e-10    97.5      -0.6681       -0.6749                  True             True          -0.6307
+    LUM         17        21165    0.6039 1.708201e-08 2.249131e-07    98.4       0.4942        0.7116                  True             True           0.6239
+   CD68         17        21165    0.2687 4.463574e-08 5.037462e-07    93.6       0.3081        0.2187                  True             True              NaN
+    DCN         17        21165    0.5747 6.391723e-08 6.311826e-07    98.6       0.4460        0.6967                  True             True           0.5949
+   CBX6         17        21165   -0.1451 1.029691e-07 9.038396e-07    77.3      -0.1245       -0.1738                  True             True          -0.1428
+  PTK2B         17        21165    0.0724 4.958413e-07 3.917146e-06    34.6       0.0782        0.0607                  True             True           0.0501
+     C2         17        21165    0.1571 1.137235e-06 8.167417e-06    86.6       0.1311        0.1952                  True             True           0.1489
+ COL1A1         17        21165    0.2813 2.414426e-06 1.589497e-05    95.0       0.3132        0.2428                  True             True           0.3215
+  HMGB1         17        21165   -0.1463 3.680432e-06 2.236570e-05    88.4      -0.1627       -0.1224                  True             True          -0.1369
+SPARCL1         17        21165   -0.2883 1.171161e-05 6.329263e-05    97.7      -0.3333       -0.2304                  True             True          -0.2969
+   CALR         17        21165    0.1303 1.201759e-05 6.329263e-05    88.0       0.1178        0.1496                  True             True           0.0947
+   NRGN         17        21165   -0.3366 4.174317e-05 2.061069e-04    98.6      -0.3047       -0.3664                  True             True          -0.3344
+HLA-DMB         17        21165    0.0619 4.512016e-05 2.096761e-04    52.4       0.0758        0.0381                  True             True           0.0402
+  ITGB1         17        21165   -0.2577 5.030371e-05 2.207774e-04    97.2      -0.1570       -0.3783                  True             True          -0.2492
+ LGALS3         17        21165    0.2380 5.483895e-05 2.280146e-04    97.4       0.1490        0.3331                  True             True           0.2201
+  NFKB1         17        21165    0.0755 1.268321e-04 4.961556e-04    76.2       0.0721        0.0800                  True             True           0.0566
+  RUNX2         17        21165    0.1122 1.318895e-04 4.961556e-04    89.4       0.1697        0.0360                  True             True           0.1187
+  HELLS         17        21165    0.0336 2.232430e-04 8.016454e-04     4.0       0.0356        0.0204                  True             True           0.0358
+ SLC1A1         16        21095    0.0343 2.403598e-04 8.255835e-04     5.6       0.0438        0.0079                  True             True           0.0315
+HLA-DMA         17        21165    0.0850 3.009397e-04 9.827382e-04    83.1       0.1168        0.0365                  True             True           0.0675
+    FN1         17        21165    0.2211 3.185525e-04 9.827382e-04    97.9       0.2062        0.2371                  True             True           0.2432
+
+6. HKSJ + DUAL-BED + LOCO MACROPHAGE FOAMY-vs-INFLAMMATORY LTO META-ANALYSIS (TOP 25)
+     gene  n_samples  total_cells  meta_rho       p_hksj     FDR_hksj  I2_pct  rho_Carotid  rho_Coronary  both_beds_concordant  loco_concordant
+ HLA-DQA1         16        10917    0.4279 6.865029e-09 5.286072e-07    92.9       0.4196        0.4326                  True             True
+  HLA-DRA         16        10917    0.3569 4.807364e-08 1.850835e-06    92.0       0.3182        0.4084                  True             True
+  HLA-DMA         16        10917    0.3045 3.660303e-07 9.394778e-06    88.1       0.3098        0.2978                  True             True
+   S100A8         16        10917   -0.5606 4.378252e-06 8.284303e-05    98.0      -0.5973       -0.5071                  True             True
+     APOE         16        10917    0.2576 5.379418e-06 8.284303e-05    92.5       0.3061        0.1764                  True             True
+  HLA-DMB         16        10917    0.2455 6.692228e-06 8.588359e-05    87.2       0.2292        0.2733                  True             True
+ HLA-DRB5         16        10917    0.2902 8.564415e-06 9.420856e-05    92.0       0.3069        0.2674                  True             True
+    TREM2         16        10917    0.2044 1.655780e-05 1.593688e-04    87.2       0.2127        0.1948                  True             True
+     C1QB         16        10917    0.3141 4.641759e-05 3.633102e-04    95.7       0.4067        0.1577                  True             True
+   CDKN2A         16        10917    0.0753 4.718315e-05 3.633102e-04    27.3       0.0712        0.0904                  True             True
+     NRGN         16        10917   -0.1941 1.043547e-04 6.696278e-04    91.2      -0.2499       -0.0947                  True             True
+     CD14         16        10917    0.1652 1.043576e-04 6.696278e-04    88.9       0.1972        0.1069                  True             True
+       C2         16        10917    0.2000 1.995249e-04 1.159556e-03    88.4       0.2816        0.0683                  True             True
+   PPFIA3         15        10797    0.0478 2.108284e-04 1.159556e-03     0.0       0.0499        0.0339                  True             True
+     C1QA         16        10917    0.2787 2.872367e-04 1.474482e-03    96.0       0.3877        0.1026                  True             True
+     CD68         16        10917    0.1440 6.113459e-04 2.942102e-03    89.1       0.2001        0.0522                  True             True
+  SPARCL1         16        10917    0.0723 7.261978e-04 3.289249e-03    46.4       0.0612        0.1024                  True             True
+TNFRSF11B         13        10436    0.0413 1.234548e-03 5.281121e-03     0.2       0.0470        0.0096                  True             True
+    CALD1         16        10917    0.0850 2.008726e-03 8.140626e-03    68.9       0.0880        0.0789                  True             True
+   S100A9         16        10917   -0.3784 2.384451e-03 9.180135e-03    98.4      -0.4453       -0.2827                  True             True
+    VAMP2         16        10917    0.0642 2.741286e-03 1.005138e-02    53.4       0.0555        0.0896                  True             True
+      LUM         16        10917    0.0639 2.955038e-03 1.034263e-02    52.3       0.0684        0.0537                  True             True
+   CLEC9A         14        10258    0.0487 4.203158e-03 1.407144e-02    31.6       0.0311        0.0925                  True             True
+   PPP3CC         16        10917    0.0319 4.556965e-03 1.462026e-02     0.0       0.0302        0.0426                  True             True
+    ACTA2         16        10917    0.0472 5.578919e-03 1.718307e-02    37.0       0.0427        0.0641                  True             True
+
+7. QUAD-DOMAIN TRIANGULATION (074DvB v4.0 x 074DvC v4.0 x 082AvC x 106AvA)
+    gene                 category         comparison  PP_H4_primary  PP_H4_LDGated_1e5                 coloc_tier  pass_HEIDI  PP_SCZ_Vasc_only  PP_3way_shared       lipid_mediation_call  top_DE_cell_type  hedges_g_mod  p_moderated  ambient_robust  vsmc_LTO_rho  vsmc_p_hksj  both_beds_concordant  loco_concordant  mac_LTO_rho   mac_p_hksj            082AvC_Brain_snRNA 106AvA_SCZ_DNAm        Composite_Tier
+ SPARCL1       Opposing_Astro_ECM  SCZ_vs_CAD_Aragam         0.0077             0.9960   Tier2_Secondary_CS_Coloc        True            0.0000          0.0002           Distinct_or_Null       Endothelial        -1.530     0.005652            True       -0.2883 1.171161e-05                  True             True       0.0723 7.261978e-04                             —     106AvA(n=1) TierA_MultiModal_Core
+     C4A        Shared_Complement  SCZ_vs_CAD_Aragam         0.0000             0.8920   Tier2_Secondary_CS_Coloc       False            0.0000          0.0000           Distinct_or_Null  VSMC_Contractile        -0.101     0.771979           False       -0.0104 2.457204e-01                  True             True      -0.0132 7.746921e-01                             —     106AvA(n=1)  TierC_Single_Or_Null
+   ERBB2             Shared_Other  SCZ_vs_CAD_Aragam         0.0412             0.7280   Tier2_Secondary_CS_Coloc        True            0.0000          0.0343           Distinct_or_Null   VSMC_OsteoFibro        -0.887     0.043441            True       -0.0095 4.383043e-01                 False            False       0.0248 8.552247e-02                             —     106AvA(n=1)   TierB_Dual_Anchored
+   PTK2B    Opposing_Synaptic_Hub  SCZ_vs_CAD_Aragam         0.7078             0.7078 Tier1b_Primary_Coloc_HetLD       False            0.9931          0.0012 SCZ_Vasc_Lipid_Independent Macrophage_Plaque        -0.864     0.047169            True        0.0724 4.958413e-07                  True             True      -0.0889 1.565736e-02                             —     106AvA(n=1) TierA_MultiModal_Core
+    AGER        Opposing_MHC_RAGE  SCZ_vs_CAD_Aragam         0.0000             0.6057  Tier3_Distinct_Signals_H3       False            0.0000          0.0000           Distinct_or_Null Macrophage_Plaque        -0.296     0.410880           False        0.0244 2.963242e-03                  True             True      -0.0151 2.181899e-01                             —     106AvA(n=1)   TierB_Dual_Anchored
+  CDKN2B          ATH_9p21_Anchor  SCZ_vs_CAD_Aragam         0.0049             0.3740       Null_or_Underpowered        True            0.0000          0.4951           Distinct_or_Null  VSMC_Contractile         0.266     0.457053           False        0.0391 1.354514e-02                  True             True       0.0095 4.057648e-01                             —     106AvA(n=1)  TierC_Single_Or_Null
+  CDKN2A          ATH_9p21_Anchor  SCZ_vs_CAD_Aragam         0.0049             0.3736       Null_or_Underpowered        True            0.0000          0.5010        3Way_Lipid_Mediated   VSMC_OsteoFibro         1.326     0.010115            True        0.0929 5.161067e-03                  True             True       0.0753 4.718315e-05                             —     106AvA(n=1) TierA_MultiModal_Core
+ HLA-DMA            Shared_MHC_II  SCZ_vs_CAD_Aragam         0.0010             0.2657  Tier3_Distinct_Signals_H3        True            0.0000          0.0000           Distinct_or_Null     Dendritic_APC         2.003     0.001750           False        0.0850 3.009397e-04                  True             True       0.3045 3.660303e-07                             —     106AvA(n=1) TierA_MultiModal_Core
+    CALR            Opposing_CHIP SCZ_vs_CAC_Kavousi         0.0104             0.0593       Null_or_Underpowered        True            0.0000          0.1297           Distinct_or_Null Macrophage_Plaque         4.775     0.000028            True        0.1303 1.201759e-05                  True             True       0.0505 2.496994e-01                             —     106AvA(n=1)   TierB_Dual_Anchored
+    DAXX        Opposing_Telomere  SCZ_vs_CAD_Aragam         0.0026             0.0416       Null_or_Underpowered       False            0.0000          0.0000           Distinct_or_Null       Endothelial         0.390     0.290427           False        0.0011 9.112821e-01                 False            False       0.0240 1.971605e-01                             —     106AvA(n=1)  TierC_Single_Or_Null
+  PPFIA3   Shared_Vesicular_Triad SCZ_vs_CAC_Kavousi         0.0381             0.0381       Null_or_Underpowered        True            0.0000          0.0008           Distinct_or_Null       Endothelial        -0.428     0.251383           False       -0.0140 2.286888e-01                  True             True       0.0478 2.108284e-04                             —     106AvA(n=1)  TierC_Single_Or_Null
+   TERF2        Opposing_Telomere SCZ_vs_CAC_Kavousi         0.0260             0.0260       Null_or_Underpowered       False            0.0000          0.0188           Distinct_or_Null Macrophage_Plaque        -0.651     0.105605           False        0.0014 8.402427e-01                 False            False       0.0376 7.284348e-02                             —     106AvA(n=1)  TierC_Single_Or_Null
+    NRGN          Shared_Synaptic SCZ_vs_CAC_Kavousi         0.0213             0.0213       Null_or_Underpowered        True            0.8556          0.0209 SCZ_Vasc_Lipid_Independent   VSMC_OsteoFibro         3.396     0.000149            True       -0.3366 4.174317e-05                  True             True      -0.1941 1.043547e-04                             —     106AvA(n=1) TierA_MultiModal_Core
+    CBX6   Shared_PRC1_Senescence SCZ_vs_CAC_Kavousi         0.0182             0.0182       Null_or_Underpowered        True            0.0798          0.0110           Distinct_or_Null   VSMC_OsteoFibro        -2.034     0.001635            True       -0.1451 1.029691e-07                  True             True       0.0199 4.595218e-01                             —     106AvA(n=1)   TierB_Dual_Anchored
+  PPP3CC               Shared_LTP  SCZ_vs_CAD_Aragam         0.0178             0.0178       Null_or_Underpowered        True            0.0000          0.0010           Distinct_or_Null         T_NK_Cell        -1.005     0.028549            True       -0.0144 2.194942e-01                 False            False       0.0319 4.556965e-03                             —     106AvA(n=1)   TierB_Dual_Anchored
+   NFKB1      Shared_Inflammatory SCZ_vs_CAC_Kavousi         0.0086             0.0086       Null_or_Underpowered        True            0.0000          0.9947        3Way_Lipid_Mediated   VSMC_OsteoFibro        -1.028     0.026331            True        0.0755 1.268321e-04                  True             True      -0.0431 3.879487e-02                             —     106AvA(n=1) TierA_MultiModal_Core
+HLA-DRB5            Shared_MHC_II SCZ_vs_CAC_Kavousi         0.0057             0.0064  Tier3_Distinct_Signals_H3        True            0.0000          0.0000           Distinct_or_Null       Endothelial        -4.044     0.000064            True        0.1125 1.208804e-02                  True             True       0.2902 8.564415e-06                             —     106AvA(n=1) TierA_MultiModal_Core
+   HELLS Opposing_Heterochromatin  SCZ_vs_CAD_Aragam         0.0047             0.0047       Null_or_Underpowered        True            0.0000          0.0326           Distinct_or_Null         T_NK_Cell         0.588     0.135047           False        0.0336 2.232430e-04                  True             True       0.0306 6.922835e-02                             —     106AvA(n=1)  TierC_Single_Or_Null
+  SLC1A1       Opposing_Redox_Glu SCZ_vs_CAC_Kavousi         0.0044             0.0044       Null_or_Underpowered        True            0.0076          0.0000           Distinct_or_Null   VSMC_OsteoFibro         0.048     0.889887           False        0.0343 2.403598e-04                  True             True       0.0130 3.304811e-01                             —     106AvA(n=1)  TierC_Single_Or_Null
+    CBX4   Shared_PRC1_Senescence SCZ_vs_CAC_Kavousi         0.0042             0.0042       Null_or_Underpowered        True            0.0092          0.0020           Distinct_or_Null Macrophage_Plaque        -0.658     0.102656           False        0.0452 1.010696e-02                 False             True      -0.0017 9.347543e-01                             —     106AvA(n=1)  TierC_Single_Or_Null
+     MAG           Opposing_Oligo  SCZ_vs_CAD_Aragam         0.0017             0.0017       Null_or_Underpowered        True            0.0000          0.0457           Distinct_or_Null       Endothelial        -0.015     0.964721           False        0.0563 4.985845e-02                  True             True      -0.0012 9.575036e-01 Microglia(FC=+1.68,p=2.7e-02)     106AvA(n=1)  TierC_Single_Or_Null
